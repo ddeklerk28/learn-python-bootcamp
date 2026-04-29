@@ -1,0 +1,3 @@
+Hello my name is Dirk, and I am a Frontend Engineer.
+I like cooking and baking. And I love my doggies.
+I would like to learn more about backend development and databases.
